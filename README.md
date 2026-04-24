@@ -7,15 +7,9 @@
 ## Overview  
 This project analyzes arrest data in Chicago (2019–2022) to explore the potential of machine learning models in predicting future arrest hotspots. The study critically examines the systemic biases in policing and proposes data-driven solutions to identify areas with heightened risks of future arrests. Our approach integrates historical crime data with neighborhood features such as socioeconomic factors, walkability, and transit accessibility.
 
----
-
 ## Contributors  
-- **Ken Fukutomi**  
-  *University of Michigan, Bachelor's of Science  
-- **Benjamin Spilo**  
-  *University of Michigan, Bachelor's in Science & Informatics*
+Ben Spilo and Ken Fukutomi
 
----
 
 ## Abstract  
 Arrests, unlike crime reports, often reflect systemic biases due to their dependence on police discretion. This project focuses on arrests as a measure of "criminality" while acknowledging the disproportionate policing of minority and low-income communities. Using machine learning, we aim to forecast future arrest hotspots in Chicago.  
@@ -23,8 +17,6 @@ Arrests, unlike crime reports, often reflect systemic biases due to their depend
 Our predictive model incorporates socioeconomic and infrastructural variables, such as walkability, transit accessibility, and income levels, to provide a nuanced understanding of neighborhood conditions influencing arrest trends.
 
 [Project Proposal](https://xfliang.notion.site/Final-Proposal-e08b2c8a118d4fd19747bded1c87b7df)  
-
----
 
 ## Methodology  
 
@@ -51,19 +43,13 @@ We employed the k-Nearest Neighbors (k-NN) algorithm to predict crime and arrest
 > **More Info:**  
 > [Scikit-learn k-NN Documentation](https://scikit-learn.org/stable/modules/generated/sklearn.neighbors.KNeighborsClassifier.html)
 
----
-
 ## Visualizations  
 
 ![k-NN Analysis](/additional/kNearNeigh.gif)  
 Visualizing the k-NN algorithm's application to neighborhood crime prediction.
 
----
-
 ## Feasibility and Next Steps  
 This project demonstrates the feasibility of using machine learning for predictive policing while highlighting systemic challenges. Future iterations will integrate real-time data and additional dynamic factors, such as changing transit networks or economic trends, to refine predictions.
-
----
 
 ## Repository Usage  
 
